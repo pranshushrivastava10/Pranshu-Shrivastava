@@ -22,6 +22,7 @@ def test_all_six_dashboards_linked():
 
 def test_no_outdated_facts():
     assert "Gurugram" not in HTML
+    assert "Open to UAE" not in HTML and "UAE, Europe" not in HTML
     assert "pranshu.shrivastava15@gmail.com" not in HTML
 
 
